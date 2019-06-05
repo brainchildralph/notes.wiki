@@ -1,15 +1,13 @@
 # Beaglebone Black
 
 
-| board  | cable  |
+|Board|Cable|
 |:---:|:---:|
-|  o | x  |
+|Pin 1 (GND)|Black (GND)|
+|Pin 4 (RX)|Green (TX)|
+|Pin 5 (TX)|White (RX)|
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+
 
 <div>xxx</div>
 {.style=background:red}
