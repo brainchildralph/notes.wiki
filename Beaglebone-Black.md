@@ -10,7 +10,7 @@
 
 
 <div>xxx</div>
-{.style=background:red}
+{:style="background:red;"}
 
 content...
 
